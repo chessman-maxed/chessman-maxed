@@ -14,9 +14,30 @@
 🌐 Building full-stack applications
 ☁️ Exploring cloud & DevOps
 🎯 Turning ideas into products
-````
+```
 
 > **Currently learning:** Real backend engineering — APIs, Redis, caching, queues, load handling, and how systems survive traffic.
+
+---
+
+## 💼 Experience & Internships
+
+### 🏢 Salesforce Operations Intern
+**Salesforce Operations Internship — Completed**
+
+Worked with Salesforce CRM to understand and perform practical sales and customer relationship management operations.
+
+**Key Areas Covered:**
+- Salesforce CRM fundamentals and navigation.
+- Account and Contact management.
+- Opportunity creation and sales pipeline management.
+- Opportunity stages, probability and expected revenue.
+- Case creation and management.
+- Case status, priority and ownership management.
+- Activity feeds and record management.
+- Practical CRM workflows and process documentation.
+
+📄 **[View Internship Documentation & Weekly Reports](https://github.com/chessman-maxed/Salesforce-Internship-Documentation)**
 
 ---
 
@@ -224,4 +245,3 @@ I'm particularly interested in understanding **why systems work**, not just maki
 <p align="center">
   <i>Building. Learning. Breaking things. Building them better.</i>
 </p>
-```
