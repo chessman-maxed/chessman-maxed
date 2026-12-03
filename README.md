@@ -23,44 +23,43 @@
 ## 💼 Experience & Internships
 
 ### 🏢 Salesforce Operations Intern
+
 **Salesforce Operations Internship — Completed**
 
-Worked with Salesforce CRM to understand and perform practical sales and customer relationship management operations.
+Worked with Salesforce CRM on practical sales and customer relationship management operations.
 
 **Key Areas Covered:**
 - Salesforce CRM fundamentals and navigation.
 - Account and Contact management.
 - Opportunity creation and sales pipeline management.
 - Opportunity stages, probability and expected revenue.
-- Case creation and management.
-- Case status, priority and ownership management.
-- Activity feeds and record management.
-- Practical CRM workflows and process documentation.
+- Case creation, status and priority management.
+- Activity tracking and CRM process documentation.
 
-📄 **[View Internship Documentation & Weekly Reports](https://github.com/chessman-maxed/Salesforce-Internship-Documentation)**
+📄 [**View Internship Documentation & Weekly Reports**](https://github.com/chessman-maxed/Salesforce-Internship-Documentation)
 
 ---
 
 ## 🧩 What I'm Working On
 
-* 🔧 Building scalable backend systems
-* ⚡ Exploring **Redis, caching & distributed systems**
-* 🧠 Practicing **DSA & problem solving**
-* 🌐 Building full-stack applications
-* ☁️ Learning **AWS, Docker & deployment**
-* 🚀 Turning ideas into usable products
+- 🔧 Building scalable backend systems
+- ⚡ Exploring **Redis, caching & distributed systems**
+- 🧠 Practicing **DSA & problem solving**
+- 🌐 Building full-stack applications
+- ☁️ Learning **AWS, Docker & deployment**
+- 🚀 Turning ideas into usable products
 
 ---
 
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img 
+  <img
     src="https://github-readme-stats.vercel.app/api?username=chessman-maxed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
     height="180"
     alt="Saumil's GitHub Stats"
   />
-  <img 
+  <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=chessman-maxed&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
     height="180"
     alt="Saumil's Top Languages"
@@ -90,12 +89,12 @@ A distributed task queue and job scheduling system focused on real backend engin
 
 **Focus:**
 
-* Job queues
-* Retries & replay
-* Redis
-* Worker architecture
-* API design
-* Failure handling
+- Job queues
+- Retries & replay
+- Redis
+- Worker architecture
+- API design
+- Failure handling
 
 🔗 [View Repository](https://github.com/chessman-maxed/Orchestrix)
 
@@ -109,11 +108,11 @@ A cybersecurity-focused fraud detection simulation platform.
 
 **Focus:**
 
-* Fraud detection
-* Transaction simulation
-* Account freezing
-* Data visualization
-* Backend APIs
+- Fraud detection
+- Transaction simulation
+- Account freezing
+- Data visualization
+- Backend APIs
 
 🔗 [View Repository](https://github.com/chessman-maxed/Sentinel)
 
@@ -125,25 +124,24 @@ A cybersecurity-focused fraud detection simulation platform.
 
 <td width="50%">
 
-### 🎬 CinePass
+### 🧠 Athena
 
-A full-stack entertainment platform exploring authentication, payments and modern web architecture.
+A TypeScript-powered GitHub extension that actively and passively monitors developer workflows, provides guidance and warns against potentially harmful actions with explanations.
 
 **Focus:**
 
-* Next.js
-* Authentication
-* APIs
-* Payments
-* Database architecture
+- TypeScript
+- GitHub Integration
+- Workflow Monitoring
+- Developer Guidance
 
-🔗 [View Repository](https://github.com/chessman-maxed/CinePass)
+🔗 [Explore Athena](https://github.com/chessman-maxed?tab=repositories)
 
 </td>
 
 <td width="50%">
 
-### 🧠 More Projects
+### 🧩 More Projects
 
 I'm continuously building, experimenting and learning through real-world projects.
 
